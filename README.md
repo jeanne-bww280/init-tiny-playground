@@ -1,2 +1,15 @@
 # init-tiny-playground
-i make small apis. dm open.
+
+small pile of small apis. nothing serious, just useful.
+
+## stack
+
+`redis`, `cpp`
+
+## layout
+
+- `tests/` — configs
+- `tools/` — notes
+- `notes/` — wip
+- `docs/` — tests
+
